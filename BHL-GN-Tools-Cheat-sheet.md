@@ -67,6 +67,10 @@ Its functionality is also exposed as gRPC service. An example client for the ser
 There is also [gnrd](https://gnrd.globalnames.org/) web-application that allows to find names in a variety of formats -- MS World documednts, spreadsheets,
 PDFs, images, plain texts.
 
+`gnfinder` contains white, grey, and black dictionaries that are used to increases signal to noise ratio. The final dictionoaries are located at [gnfinder repo](https://github.com/gnames/gnfinder/tree/master/data/files)
+
+The dictionaries are updated by an [auxiliary repo `gnfinder-dict`](https://github.com/gnames/gnfinder-dict)
+
 ### gnindex
 
 A [web-wervice](https://bit.ly/2AZJngf) that uses GraphQL API to resolve incoming names against a large variety of datasets. This service is used by gnfinder for name reconciliation and resolution
